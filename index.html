@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeto - Marisa Monte</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="p-4 bg-dark text-white">
+    <nav class="container d-flex justify-content-between align-items-center" aria-label="Menu principal">
+      <img src="img/logo.png" alt="Logo do site sobre Marisa Monte" class="nav-img" loading="lazy">
+      <ul class="nav mt-3">
+        <li class="nav-item"><a class="nav-link text-white" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#contato">Contato</a></li>
+      </ul>
+
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" class="btn btn-warning fw-bold" aria-expanded="false" aria-controls="opcoes-acessibilidade">Acessibilidade</button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+          <button id="aumentar-fonte" class="btn btn-light fw-bold">A +</button>
+          <button id="diminuir-fonte" class="btn btn-light fw-bold">A -</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+
+    <!-- Seção inicial -->
+    <section id="inicio" class="my-5">
+      <div class="inicio-fundo d-flex flex-column flex-lg-row justify-content-between align-items-center">
+        <div class="esquerda-conteudo text-center text-lg-start">
+          <h1 class="display-4 text-primary fw-bold">Bem-vindo ao universo de Marisa Monte</h1>
+          <p class="lead">Cantora, compositora e uma das maiores vozes da música popular brasileira.</p>
+          <a href="#sobre" class="btn btn-primary btn-lg fw-semibold">Quero conhecer!</a>
+        </div>
+        <img src="img/marisa-monte1.jpg" alt="Foto de Marisa Monte sorrindo em um show" title="Marisa Monte em apresentação ao vivo" class="img-fluid rounded-4 mt-4 mt-lg-0" width="400">
+      </div>
+    </section>
+
+    <!-- Seção sobre -->
+    <section id="sobre" class="my-5 pt-5">
+      <div class="container d-flex flex-column flex-lg-row align-items-center">
+        <div class="col-lg-4 d-flex justify-content-center mb-4 mb-lg-0">
+          <img src="img/marisa-monte2.jpg" alt="Retrato de Marisa Monte com fundo artístico" class="rounded-pill" width="250" height="300" loading="lazy">
+        </div>
+        <div class="col-lg-7">
+          <h2>Quem é Marisa Monte</h2>
+          <p class="p-2">
+            Marisa Monte é uma das artistas mais consagradas da música brasileira. Sua carreira é marcada por sucessos que misturam MPB, samba, pop e música internacional. Além de sua voz marcante, é também compositora, produtora e integrante do grupo <strong>Tribalistas</strong>, ao lado de Arnaldo Antunes e Carlinhos Brown.
+          </p>
+          <p class="p-2">
+            Entre seus álbuns mais conhecidos estão <em>Mais</em> (1991), <em>Memórias, Crônicas e Declarações de Amor</em> (2000) e <em>Portas</em> (2021).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" aria-labelledby="galeria-titulo">
+      <h2 id="galeria-titulo" class="text-center pt-5">Galeria</h2>
+      <div class="container p-3 mt-3 fundo-galeria">
+        <div class="row justify-content-center g-4">
+          <div class="col-md-4">
+            <img src="img/marisa-show1.jpg" alt="Marisa Monte cantando no palco com luzes azuis ao fundo" class="img-fluid rounded-5" loading="lazy">
+          </div>
+          <div class="col-md-4">
+            <img src="img/marisa-show2.jpg" alt="Marisa Monte em apresentação ao vivo, sorrindo e segurando o microfone" class="img-fluid rounded-5" loading="lazy">
+          </div>
+          <div class="col-md-4">
+            <img src="img/marisa-tribalistas.jpg" alt="Trio Tribalistas: Marisa Monte, Arnaldo Antunes e Carlinhos Brown juntos em apresentação" class="img-fluid rounded-5" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+      <div class="container p-5 d-flex justify-content-center">
+        <div class="col-md-8 col-lg-10 rounded-5 formulario bg-light shadow p-4">
+          <h2 class="mb-3">Entre em contato</h2>
+          <form aria-label="Formulário de contato">
+            <div class="form-group mb-3">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo" required>
+            </div>
+            <div class="form-group mb-3">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email" required>
+            </div>
+            <div class="form-group mb-3">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="text-center p-3 fst-italic bg-dark text-white">
+    <p>Acesse nossas redes:</p>
+    <nav aria-label="Redes sociais">
+      <a href="#" class="text-white me-3"><i class="bi bi-whatsapp"></i><span class="visually-hidden">WhatsApp</span></a>
+      <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i><span class="visually-hidden">Instagram</span></a>
+      <a href="#" class="text-white"><i class="bi bi-tiktok"></i><span class="visually-hidden">TikTok</span></a>
+    </nav>
+    <p class="mt-3">Desenvolvido para fins educacionais. Projeto fictício sem fins comerciais.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

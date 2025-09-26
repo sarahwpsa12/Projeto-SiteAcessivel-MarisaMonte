@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300..900&family=Playfair+Display:wght@400;600;700&display=swap');
+
+:root {
+    --azul-profundo: #1E3A5F;
+    --azul-claro: #5A86B1;
+    --lilas: #9C7CA5;
+    --rosa-suave: #EBD6E1;
+    --branco: #ffffff;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #fdfdfd;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: var(--azul-profundo);
+    color: var(--branco);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.nav-link {
+    color: var(--branco) !important;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: var(--rosa-suave) !important;
+}
+
+/* SEÇÃO INÍCIO */
+.inicio-fundo {
+    background: linear-gradient(to right, rgba(30,58,95,0.85), rgba(156,124,165,0.75)),
+                url('img/4965007.jpg') center/cover no-repeat;
+    border-radius: 40px;
+    width: 100%;
+    padding: 50px;
+    color: var(--branco);
+}
+
+.display-4 {
+    font-family: 'Playfair Display', serif;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+.botao-inicio {
+    background-color: var(--lilas);
+    border-radius: 40px;
+    border: none;
+    padding: 0.8em 2em;
+    font-weight: bold;
+    color: var(--branco);
+    transition: background 0.3s ease;
+}
+.botao-inicio:hover {
+    background-color: var(--azul-claro);
+}
+
+/* SEÇÃO SOBRE */
+#sobre {
+    background: linear-gradient(135deg, var(--rosa-suave) 20%, #fff 100%);
+    border-radius: 20px;
+    padding: 3rem;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--azul-profundo);
+    margin-bottom: 1.5rem;
+}
+
+/* GALERIA */
+#galeria {
+    background-color: #f8f8f8;
+    padding: 4rem 2rem;
+}
+
+#galeria img {
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+#galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* FORMULÁRIO */
+#contato {
+    background: linear-gradient(to bottom, var(--azul-claro), var(--azul-profundo));
+    padding: 4rem 0;
+    color: var(--branco);
+}
+
+.formulario {
+    background-color: var(--branco);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.formulario h2 {
+    color: var(--azul-profundo);
+}
+
+.form-control {
+    background-color: #F9F9F9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.formulario button {
+    background-color: var(--lilas);
+    border: none;
+    color: var(--branco);
+    font-weight: bold;
+    border-radius: 30px;
+    transition: background 0.3s ease;
+}
+.formulario button:hover {
+    background-color: var(--azul-profundo);
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--azul-profundo);
+    color: var(--branco);
+    font-size: 0.9rem;
+    padding: 2rem;
+}
+
+footer a {
+    color: var(--rosa-suave);
+    transition: color 0.3s ease;
+}
+footer a:hover {
+    color: var(--branco);
+}
+
+/* ACESSIBILIDADE */
+.menu-acessibilidade{
+    position: fixed;
+    top:2rem;
+    right:20px;
+    z-index: 1000;
+}
+.rotacao-botao{
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+.opcoes-acessibilidade{
+    margin-top:10px;
+    display: flex;
+    flex-direction: column;
+}
+.opcoes-acessibilidade button{
+    margin-bottom: 5px;
+}
+.apresenta-lista{
+    display: none;
+}
